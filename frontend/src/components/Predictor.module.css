@@ -1,0 +1,294 @@
+.section {
+  padding: 80px 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionLabel {
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.sectionSub {
+  text-align: center;
+  color: var(--text2);
+  font-size: 1rem;
+  margin-bottom: 56px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Input Panel Card */
+.inputCard {
+  padding: 32px;
+  background: rgba(10,15,36,0.75);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cardIcon {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+  background: rgba(145,94,255,0.15);
+  border: 1px solid rgba(145,94,255,0.25);
+}
+
+.cardTitle {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cardSub {
+  font-size: 0.8rem;
+  color: var(--text3);
+  margin-top: 2px;
+}
+
+/* Fields */
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field { display: flex; flex-direction: column; gap: 8px; }
+
+.sliderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sliderVal {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--purple);
+  background: rgba(145,94,255,0.12);
+  padding: 2px 12px;
+  border-radius: 100px;
+  transition: color 0.3s ease;
+}
+
+.sliderRange {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--text3);
+  margin-top: 4px;
+}
+
+/* Result card */
+.resultCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 90px;
+}
+
+.gaugeCard {
+  padding: 36px 28px;
+  background: rgba(10,15,36,0.75);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  transition: border-color 0.4s ease;
+}
+
+.gaugeCard.danger { border-color: rgba(255,107,107,0.3); box-shadow: 0 0 40px rgba(255,107,107,0.08); }
+.gaugeCard.safe   { border-color: rgba(0,229,160,0.3);  box-shadow: 0 0 40px rgba(0,229,160,0.06); }
+
+.gaugeTitle {
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Prob bars */
+.probCard {
+  padding: 24px 28px;
+  background: rgba(10,15,36,0.75);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  backdrop-filter: blur(20px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.probTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.barRow { display: flex; flex-direction: column; gap: 8px; }
+
+.barMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.barLabel { font-size: 0.88rem; color: var(--text2); font-weight: 500; }
+.barPct   { font-size: 0.95rem; font-weight: 700; }
+
+.track {
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.8s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Recs card */
+.recsCard {
+  padding: 24px 28px;
+  background: rgba(10,15,36,0.75);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  backdrop-filter: blur(20px);
+}
+
+.recsTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+
+.recs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rec {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--text2);
+  line-height: 1.5;
+}
+
+.recDot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--grad-main);
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+/* Empty/loading state */
+.emptyState {
+  padding: 48px 28px;
+  background: rgba(10,15,36,0.75);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  color: var(--text3);
+  min-height: 280px;
+}
+
+.emptyIcon { font-size: 3rem; opacity: 0.5; }
+
+.spinner {
+  width: 44px; height: 44px;
+  border: 3px solid rgba(255,255,255,0.08);
+  border-top-color: var(--purple);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+/* Demo badge */
+.demoBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 100px;
+  background: rgba(255,209,102,0.1);
+  border: 1px solid rgba(255,209,102,0.25);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffd166;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+  .resultCard { position: static; }
+}
+
+@media (max-width: 540px) {
+  .row2 { grid-template-columns: 1fr; }
+  .inputCard, .gaugeCard, .probCard, .recsCard { padding: 22px 18px; }
+}

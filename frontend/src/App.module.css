@@ -1,0 +1,50 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  background: rgba(5,8,22,0.9);
+  padding: 40px 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.footerLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.footerBrand {
+  font-family: var(--font-head);
+  font-weight: 700;
+  background: var(--grad-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.footerText {
+  font-size: 0.85rem;
+  color: var(--text3);
+}
+
+.footerSub {
+  font-size: 0.78rem;
+  color: var(--text3);
+  opacity: 0.6;
+}
